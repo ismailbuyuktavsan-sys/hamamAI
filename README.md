@@ -1,0 +1,2 @@
+# hamamAI
+Automated AI
