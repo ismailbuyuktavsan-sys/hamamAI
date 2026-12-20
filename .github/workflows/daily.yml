@@ -1,0 +1,38 @@
+
+name: Hamam Bocegi AI - Daily Production
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-video-production
+  cancel-in-progress: false
+
+jobs:
+  create-episode:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download project
+        uses: actions/checkout@v4
+
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate episode
+        run: python main.py
+
+      - name: Save episode to repository
+        run: |
+          git config user.name "Hamam Bocegi AI"
+          git config user.email "actions@users.noreply.github.com"
+          git add output/
+          git diff --cached --quiet || git commit -m "Create new AI episode"
+          git push
