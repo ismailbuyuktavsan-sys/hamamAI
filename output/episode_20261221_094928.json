@@ -1,0 +1,18 @@
+{
+  "character": {
+    "name": "Memo",
+    "description": "Komik, kendine güvenen, biraz tembel ve sürekli başını belaya sokan bir hamam böceği."
+  },
+  "title": "Memo Ev Sahibi Oluyor",
+  "idea": "Memo mutfaktaki küçük bir köşeyi kiraya vermeye çalışır.",
+  "format": "YouTube Shorts",
+  "target_duration": "30-60 seconds",
+  "scenes": [
+    "Memo boş bir dolap köşesini daire ilan eder.",
+    "Kendisine lüks rezidans dediği yeri tanıtır.",
+    "Kiracı adayı evin çok küçük olduğunu söyler.",
+    "Memo aidatın da ayrıca alınacağını açıklar."
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-21T09:49:28.875269"
+}
