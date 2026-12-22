@@ -1,0 +1,18 @@
+{
+  "character": {
+    "name": "Memo",
+    "description": "Komik, kendine güvenen, biraz tembel ve sürekli başını belaya sokan bir hamam böceği."
+  },
+  "title": "Memo İş Görüşmesinde",
+  "idea": "Memo bir şirkette işe girmeye çalışır.",
+  "format": "YouTube Shorts",
+  "target_duration": "30-60 seconds",
+  "scenes": [
+    "Memo takım elbisesiyle iş görüşmesine gelir.",
+    "İnsan kaynakları ona deneyimini sorar.",
+    "Memo bütün evlerde çalıştığını söyler.",
+    "Görüşmeci şirketin böcek ilacı ürettiğini açıklayınca Memo donar."
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-22T09:41:49.356479"
+}
