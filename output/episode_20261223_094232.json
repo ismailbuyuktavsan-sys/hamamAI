@@ -1,0 +1,18 @@
+{
+  "character": {
+    "name": "Memo",
+    "description": "Komik, kendine güvenen, biraz tembel ve sürekli başını belaya sokan bir hamam böceği."
+  },
+  "title": "Memo Markette",
+  "idea": "Memo alışverişe çıkar ama bütçesini yönetemez.",
+  "format": "YouTube Shorts",
+  "target_duration": "30-60 seconds",
+  "scenes": [
+    "Memo markete girer ve alışveriş listesine bakar.",
+    "Bir peynir kırıntısı görünce bütün bütçesini harcamaya karar verir.",
+    "Kasada parasının yetmediğini fark eder.",
+    "Sonunda alışveriş arabasını bırakıp kaçar."
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-23T09:42:32.532564"
+}
