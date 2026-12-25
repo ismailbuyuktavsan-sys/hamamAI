@@ -1,0 +1,18 @@
+{
+  "character": {
+    "name": "Memo",
+    "description": "Komik, kendine güvenen, biraz tembel ve sürekli başını belaya sokan bir hamam böceği."
+  },
+  "title": "Memo'nun Gece Vardiyası",
+  "idea": "Memo gece mutfağı kendi restoranı ilan eder.",
+  "format": "YouTube Shorts",
+  "target_duration": "30-60 seconds",
+  "scenes": [
+    "Memo mutfağa girer ve kendisini restoran müdürü ilan eder.",
+    "Bir ekmek kırıntısını müşterilere sunulacak özel yemek olarak tanıtır.",
+    "Hayali müşterilere büyük bir ziyafet verdiğini anlatır.",
+    "Sonunda kendi hazırladığı menüyü kendisi bile beğenmez."
+  ],
+  "status": "SCRIPT_READY",
+  "created_at": "2026-12-25T09:40:09.736474"
+}
